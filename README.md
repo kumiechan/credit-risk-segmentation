@@ -62,3 +62,8 @@ The analysis followed several key steps:
 - Seaborn
 - Matplotlib
 - Scikit-learn
+## Project Notebook
+
+You can view the full analysis here:
+
+[Credit Risk Segmentation Notebook](Credit_Analysis.ipynb)
